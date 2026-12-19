@@ -1,0 +1,39 @@
+{
+    "version": "0.4.2",
+    "description": "Fast, native YouTube Music desktop app built in Rust.",
+    "homepage": "https://aerimusic.app",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-portable-0.4.2.zip",
+            "hash": "8eca0f4ac69e5043d0b4a45bdd4d66855c3c130afea1d5b8e694d2e0c6d61760"
+        },
+        "arm64": {
+            "url": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-portable-0.4.2-arm64.zip",
+            "hash": "eedf959ad577e553e10aeb653990069889fc5d59dac0f5f6e400b0e98c34ae18"
+        }
+    },
+    "bin": "ytm-rs.exe",
+    "shortcuts": [
+        [
+            "ytm-rs.exe",
+            "Aeri"
+        ]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://api.github.com/repos/grapedjuice/ytm-rs/releases",
+        "jsonpath": "$[0].tag_name",
+        "regex": "^v?([\\w.-]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/grapedjuice/ytm-rs/releases/download/v$version/ytm-rs-portable-$version.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/grapedjuice/ytm-rs/releases/download/v$version/ytm-rs-portable-$version-arm64.zip"
+            }
+        }
+    }
+}
