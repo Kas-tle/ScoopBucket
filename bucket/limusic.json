@@ -26,13 +26,13 @@
     ],
     "bin": [
         [
-            "limusic-app.exe",
+            "limusic-native.exe",
             "limusic"
         ]
     ],
     "shortcuts": [
         [
-            "limusic-app.exe",
+            "limusic-native.exe",
             "LiMusic"
         ]
     ],
