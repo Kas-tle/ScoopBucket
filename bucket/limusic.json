@@ -38,12 +38,12 @@
     ],
     "checkver": {
         "url": "https://github.com/SimoHypers/limusic/releases/download/beta/latest.json",
-        "regex": "\"version\"\\s*:\\s*\"(?<version>[^\"]+)\"[\\s\\S]*?\"windows-x86_64\"\\s*:\\s*\\{[\\s\\S]*?\"url\"\\s*:\\s*\"(?<url>[^\"]+)\""
+        "regex": "\"version\"\\s*:\\s*\"(?<version>[^\"]+)\"[\\s\\S]*?\"windows-x86_64\"\\s*:\\s*\\{[\\s\\S]*?\"url\"\\s*:\\s*\"https://github\\.com/SimoHypers/limusic/releases/download/(?<path>[^\"]+)\""
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "$matchUrl#/dl.7z"
+                "url": "https://github.com/SimoHypers/limusic/releases/download/$matchPath#/dl.7z"
             }
         }
     }
