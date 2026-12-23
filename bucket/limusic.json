@@ -37,7 +37,7 @@
         ]
     ],
     "checkver": {
-        "url": "https://github.com/SimoHypers/limusic/releases/download/beta/latest.json",
+        "url": "https://github.com/SimoHypers/limusic/releases/download/native/latest.json",
         "regex": "\"version\"\\s*:\\s*\"(?<version>[^\"]+)\"[\\s\\S]*?\"windows-x86_64\"\\s*:\\s*\\{[\\s\\S]*?\"url\"\\s*:\\s*\"https://github\\.com/SimoHypers/limusic/releases/download/(?<path>[^\"]+)\""
     },
     "autoupdate": {
