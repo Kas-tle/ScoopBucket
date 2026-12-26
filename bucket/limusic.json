@@ -1,12 +1,12 @@
 {
-    "version": "2.0.0-beta.6",
+    "version": "2.0.0",
     "description": "Feature rich, native desktop YouTube Music client built with Tauri and Rust",
     "homepage": "https://github.com/SimoHypers/limusic",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SimoHypers/limusic/releases/download/native-v2.0.0-beta.6/limusic_2.0.0-beta.6_x64-setup.exe#/dl.7z",
-            "hash": "34268cd80337781eac9f5f38ef95b95e692c5a210fae533bd00972fa05a2eb4f"
+            "url": "https://github.com/SimoHypers/limusic/releases/download/v2.0.0/limusic_2.0.0_x64-setup.exe#/dl.7z",
+            "hash": "00a3cd43c63726fd4e0d2dcd19cfc1e1b4210f52428dab138c65b56aaa527bb2"
         }
     },
     "pre_install": [
